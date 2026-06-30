@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Restaurant Master</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="startScreen">
+    <h1>🍽️ Restaurant Master</h1>
+    <p>ابدأ بإدارة مطعمك</p>
+    <button id="startBtn">ابدأ اللعبة</button>
+</div>
+
+<div id="hud">
+
+    <div class="box">
+        💰 المال:
+        <span id="money">1000</span>
+    </div>
+
+    <div class="box">
+        ⭐ السمعة:
+        <span id="rating">5</span>
+    </div>
+
+    <div class="box">
+        👥 الزبائن:
+        <span id="customers">0</span>
+    </div>
+
+    <div class="box">
+        📅 اليوم:
+        <span id="day">1</span>
+    </div>
+
+    <div class="box">
+        🕒 الوقت:
+        <span id="time">08:00</span>
+    </div>
+
+</div>
+
+<canvas id="gameCanvas" width="1600" height="900"></canvas>
+
+<div id="toolbar">
+
+<button id="moveTool">🚶 حركة</button>
+
+<button id="cookBurger">🍔 برجر</button>
+
+<button id="cookPizza">🍕 بيتزا</button>
+
+<button id="cookFries">🍟 بطاطس</button>
+
+<button id="cookDrink">🥤 مشروب</button>
+
+<button id="serveFood">🍽️ تقديم</button>
+
+<button id="cleanTable">🧹 تنظيف</button>
+
+<button id="upgradeKitchen">🍳 تطوير</button>
+
+<button id="openShop">🛒 المتجر</button>
+
+</div>
+
+<div id="customerWindow">
+
+<h2>بيانات الزبون</h2>
+
+<p>الاسم:
+<span id="customerName"></span>
+</p>
+
+<p>الطلب:
+<span id="customerOrder"></span>
+</p>
+
+<p>الصبر:
+<span id="customerPatience"></span>
+</p>
+
+<button id="closeCustomer">
+إغلاق
+</button>
+
+</div>
+
+<div id="shopWindow">
+
+<h2>🛒 متجر المطعم</h2>
+
+<button id="buyTable">
+شراء طاولة
+</button>
+
+<button id="buyChair">
+شراء كرسي
+</button>
+
+<button id="buyOven">
+شراء فرن
+</button>
+
+<button id="buyFridge">
+شراء ثلاجة
+</button>
+
+<button id="buyDecoration">
+شراء ديكور
+</button>
+
+<button id="closeShop">
+إغلاق
+</button>
+
+</div>
+
+<div id="pauseMenu">
+
+<h2>إيقاف مؤقت</h2>
+
+<button id="resumeGame">
+متابعة
+</button>
+
+<button id="saveGame">
+حفظ
+</button>
+
+<button id="loadGame">
+تحميل
+</button>
+
+</div>
+
+<div id="gameOver">
+
+<h1>انتهى اليوم</h1>
+
+<p>
+راجع أرباحك وابدأ يومًا جديدًا.
+</p>
+
+<button id="nextDay">
+اليوم التالي
+</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
